@@ -79,5 +79,5 @@ Co-founder of Rocketry Club UC, working on experimental rocketry, system design 
 
 - LinkedIn: linkedin.com/in/benjamin-ignacio-varas-ortega-30962a370
 
-📧 [benjaignacio.varasortega@gmail.com](mailto:benjaignacio.varasortega@gmail.com)
+- [benjaignacio.varasortega@gmail.com](mailto:benjaignacio.varasortega@gmail.com)
 
